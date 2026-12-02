@@ -1,0 +1,176 @@
+{
+  "products": [
+    {
+      "id": "earring-19",
+      "name": "Pink Woven Flower Earrings",
+      "category": "earrings",
+      "price_cents": 295000,
+      "featured": true
+    },
+    {
+      "id": "earring-20",
+      "name": "Purple Garden Hoop Earrings",
+      "category": "earrings",
+      "price_cents": 335000
+    },
+    {
+      "id": "earring-21",
+      "name": "Floral Skull Statement Earrings",
+      "category": "earrings",
+      "price_cents": 345000
+    },
+    {
+      "id": "earring-22",
+      "name": "Red Garden Patchwork Earrings",
+      "category": "earrings",
+      "price_cents": 310000
+    },
+    {
+      "id": "earring-23",
+      "name": "Pink and Cocoa Daisy Earrings",
+      "category": "earrings",
+      "price_cents": 320000
+    },
+    {
+      "id": "earring-24",
+      "name": "Pink Loop Blossom Earrings",
+      "category": "earrings",
+      "price_cents": 285000
+    },
+    {
+      "id": "earring-25",
+      "name": "Blue and Fuchsia Pattern Earrings",
+      "category": "earrings",
+      "price_cents": 305000
+    },
+    {
+      "id": "earring-26",
+      "name": "Blue Floral Cameo Earrings",
+      "category": "earrings",
+      "price_cents": 360000,
+      "best_seller": true
+    },
+    {
+      "id": "earring-27",
+      "name": "Blue Daisy Drop Earrings",
+      "category": "earrings",
+      "price_cents": 290000
+    },
+    {
+      "id": "earring-28",
+      "name": "Blue Daisy Clay Earrings",
+      "category": "earrings",
+      "price_cents": 275000
+    },
+    {
+      "id": "earring-29",
+      "name": "Pink Loop Flower Earrings",
+      "category": "earrings",
+      "price_cents": 315000
+    },
+    {
+      "id": "earring-30",
+      "name": "Blue Garden Cameo Earrings",
+      "category": "earrings",
+      "price_cents": 425000
+    },
+    {
+      "id": "earring-31",
+      "name": "Hammered Gold Oval Earrings",
+      "category": "earrings",
+      "price_cents": 295000
+    },
+    {
+      "id": "earring-32",
+      "name": "Rainbow Stripe Earrings",
+      "category": "earrings",
+      "price_cents": 355000,
+      "best_seller": true
+    },
+    {
+      "id": "earring-33",
+      "name": "White Blossom Leaf Earrings",
+      "category": "earrings",
+      "price_cents": 335000
+    },
+    {
+      "id": "earring-34",
+      "name": "Hammered Gold Pearl Drop Earrings",
+      "category": "earrings",
+      "price_cents": 385000
+    },
+    {
+      "id": "earring-35",
+      "name": "Pink Tulip Dangle Earrings",
+      "category": "earrings",
+      "price_cents": 325000
+    },
+    {
+      "id": "necklace-05",
+      "name": "Blue Charm Silver-Tone Necklace",
+      "category": "necklaces",
+      "price_cents": 385000,
+      "best_seller": true
+    },
+    {
+      "id": "candle-01",
+      "name": "Floral Cupcake Candle",
+      "category": "candles",
+      "price_cents": 185000
+    },
+    {
+      "id": "candle-02",
+      "name": "Butterfly Candle",
+      "category": "candles",
+      "price_cents": 210000,
+      "best_seller": true
+    },
+    {
+      "id": "candle-03",
+      "name": "Blue Floral Pillar Candle",
+      "category": "candles",
+      "price_cents": 195000,
+      "featured": true
+    },
+    {
+      "id": "candle-04",
+      "name": "Rose Candle Set",
+      "category": "candles",
+      "price_cents": 320000
+    },
+    {
+      "id": "candle-05",
+      "name": "Pastel Bubble Candle Set",
+      "category": "candles",
+      "price_cents": 275000
+    },
+    {
+      "id": "candle-06",
+      "name": "Macaron Cupcake Candle",
+      "category": "candles",
+      "price_cents": 225000
+    },
+    {
+      "id": "bracelet-02",
+      "name": "Floral Pearl Charm Bracelet",
+      "category": "bracelets",
+      "price_cents": 345000,
+      "featured": true,
+      "best_seller": true
+    },
+    {
+      "id": "pebble-painting-01",
+      "name": "Sakura Mountain Pebble Painting",
+      "category": "pebble-paintings",
+      "price_cents": 285000,
+      "featured": true
+    },
+    {
+      "id": "pebble-painting-02",
+      "name": "Floral Cottage Pebble Painting",
+      "category": "pebble-paintings",
+      "price_cents": 325000,
+      "best_seller": true
+    }
+  ]
+}
